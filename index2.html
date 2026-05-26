@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+<!--    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.css" integrity="sha512-oHDEc8Xed4hiW6CxD7qjbnI+B07vDdX7hEPTvn9pSZO1bcRqHp8mj9pyr+8RVC2GmtEfI2Bi9Ke9Ass0as+zpg==" crossorigin="anonymous" referrerpolicy="no-referrer" />-->
+    <title>Lesson34-v2</title>
+    <link rel="stylesheet" href="normalize.css">
+    <style>
+        main {
+            padding-top: 50px;
+        }
+        h1 {
+            text-align: center;
+        }
+
+        #submitButton {
+            background-color: dodgerblue;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+            padding: 4px;
+            border: 1px solid black;
+            border-radius: 5px;
+        }
+
+        #wrapper {
+            width: 250px;
+            margin-left: auto;
+            margin-right: auto;
+            border: 1px solid dimgrey;
+            border-radius: 15px;
+            padding: 10px;
+        }
+
+        #emailInput, #passwordInput {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav></nav>
+</header>
+
+<main>
+    <div id="wrapper">
+        <h1>Логін</h1>
+        <form id="loginForm">
+            <label class="myLabel">
+                Email:
+                <input id="emailInput" type="email">
+            </label>
+            <br>
+            <label class="myLabel">
+                Password:
+                <input id="passwordInput" type="password">
+            </label>
+            <br>
+            <button id="submitButton" type="submit">Login</button>
+        </form>
+        <p id="result" hidden>Успішний логін</p>
+    </div>
+</main>
+<footer>
+    <nav></nav>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
